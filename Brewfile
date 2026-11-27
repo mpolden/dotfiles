@@ -67,6 +67,8 @@ brew 'mtr'
 brew 'mvndaemon/mvnd/mvnd'
 # Runtime for a horrible language
 brew 'node@24' if work_machine?
+# A decent language
+brew 'openjdk@25' if work_machine?
 # Convert between many text formats
 brew 'pandoc'
 # A slightly better npm
