@@ -106,6 +106,11 @@ end
 
 # JAVA_HOME
 if [ -x /usr/libexec/java_home ]
+    set -l jdk_root /opt/homebrew/opt/openjdk@25/libexec/openjdk.jdk
+    set -l jdk_link ~/Library/Java/JavaVirtualMachines/openjdk-25.jdk
+    if test -d $jdk_root && not test -L $jdk_link
+        ln -s $jdk_root $jdk_link
+    end
     set -l java_home (/usr/libexec/java_home 2> /dev/null)
     if [ -n "$java_home" ]
         set -gx JAVA_HOME $java_home
