@@ -147,6 +147,8 @@ cask 'monitorcontrol'
 cask 'netnewswire' unless work_machine?
 # Window manager
 cask 'rectangle'
+# A great game distribution service
+cask 'steam' unless work_machine?
 # A streaming service that is more convenient than piracy
 cask 'spotify'
 # Synchronize files without the cloud
